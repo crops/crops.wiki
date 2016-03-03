@@ -1,5 +1,5 @@
 ##  1* . Install Docker  ##
-* Windows users must use the [Docker Toolbox for CROPS](https://dl.dropboxusercontent.com/u/19449889/DockerToolbox-CROPS.exe) installer.  
+* Windows users must use the [Docker Toolbox for CROPS](http://crops.minchev.co.uk/docker-toolbox/DockerToolbox-CROPS.exe) installer.  
 <strong>```**DO NOT USE THE STANDARD DOCKER TOOLBOX INSTALLER OR YOU WILL BE BITTEN BY THE NDIS5 BUG! **```</strong>.Bug details can be found [here](https://github.com/docker/toolbox/pull/439)
 <br><br>
 These are the choices you need to have selected when you do the DockerToolbox Installation.  If you do not have an NDIS5 checkbox, it means that you are running the <strong>wrong</strong> installer!.
@@ -14,7 +14,7 @@ Now you need to run the Zephyr installer from the Docker Quickstart Terminal. Fr
 <br><br>
 ``` $>source <(curl -s https://raw.githubusercontent.com/todorez/crops/master/installers/zephyr-installer.sh)```
 <br><br>
-If you already have the correct images, you can answer "No" to the download questions. **If you are unsure, answer "Yes" to all installer questions.** This will set up your docker in a known CROPS compliant configuration. The containers should look like, though the ids will be different:
+If you already have the correct images, you can answer "No" to the download questions. **If you are unsure, answer "Yes" to all questions.** This will set up your docker in a known CROPS compliant configuration. The containers should look like, though the ids will be different:
 <br><br>
 ``` $>docker ps -a```
 <br><br>
