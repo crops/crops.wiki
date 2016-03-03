@@ -28,3 +28,7 @@ If you already have the correct images, you can answer "No" to the download ques
 
 
 ## Troubleshooting ##
+
+If you experience any issues, please refer to the troubleshooting page below. If you the problem is not covered in the documentation and you still cannot resolve it, please open an [issue on github](https://github.com/todorez/crops/issues).
+
+* [CROPS troubleshooting](CROPS-troubleshooting)
