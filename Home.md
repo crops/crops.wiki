@@ -1,39 +1,56 @@
-## Steps ##
-1. Install Docker
- 1. Use the [Docker Toolbox for CROPS](https://dl.dropboxusercontent.com/u/19449889/DockerToolbox-CROPS.exe) installer.  
-<strong>```**DO NOT USE THE STANDARD DOCKER TOOLBOX INSTALLER OR YOU WILL BE BITTEN BY THE NDIS5 BUG! (https://github.com/docker/toolbox/pull/439)**```</strong>.
+##  1* . Install Docker  ##
+* Windows users must use the [Docker Toolbox for CROPS](https://dl.dropboxusercontent.com/u/19449889/DockerToolbox-CROPS.exe) installer.  
+<strong>```**DO NOT USE THE STANDARD DOCKER TOOLBOX INSTALLER OR YOU WILL BE BITTEN BY THE NDIS5 BUG! **```</strong>.Bug details can be found [here](https://github.com/docker/toolbox/pull/439)
 <br><br>
 These are the choices you need to have selected when you do the DockerToolbox Installation.  If you do not have an NDIS5 checkbox, it means that you are running the <strong>wrong</strong> installer!.
 <br>
 
-1. Now you need to run the Zephyr installer from the Docker Quickstart Terminal. From within the Docker Quickstart Terminal do:
-<br>
-``` $>source <(curl -s https://raw.githubusercontent.com/todorez/crops/master/installers/zephyr-installer.sh)```
-<br>
-If you already have the correct images, you can answer no to the download questions. If you are unsure, answer Y to all installer questions. This will set up your docker in a known CROPS compliant configuraton.  The containers should look like, though the ids will be different:
-<br>
-![inlineimg](images/DockerContainersRunning.JPG)
-<br>
-After the installer completes  it will provide suggestions about initializing you environment for Zephyr builds and building sample hello_world application. To build any of the other samples provided with the Zephyr source, please refere to the Zephyr source tree, which can be found at: C:\Users\user_name\crops-workspace\zephyr-source\
+[[/images/DockerToolboxCropsChoices.JPG|align=center]]
 
- 2. If the above results look correct then you should be good to proceed with the [Eclipse Plugin Instruction](http://XXX).  Remember that, for now, the REQUIRED Eclipse workspace is /Users/userNAME/crops-workspace
+* Mac users can download the standard [Docker Toolbox](https://www.docker.com/products/docker-toolbox) installer package for Mac OS X.
+ 
+## 2* . Run Zephyr Installer ##
+Now you need to run the Zephyr installer from the Docker Quickstart Terminal. From within the Docker Quickstart Terminal do:
+<br><br>
+``` $>source <(curl -s https://raw.githubusercontent.com/todorez/crops/master/installers/zephyr-installer.sh)```
+<br><br>
+If you already have the correct images, you can answer "No" to the download questions. **If you are unsure, answer "Yes" to all installer questions.** This will set up your docker in a known CROPS compliant configuration. The containers should look like, though the ids will be different:
+<br><br>
+``` $>docker ps -a```
+<br><br>
+[[/images/DockerContainersRunning.JPG|align=center]]
+<br><br>
+
+## 3* . Initialize Zephyr source and build hello world application ##
+After the installer completes, it will provide suggestions about initializing you environment for Zephyr builds and building a sample hello_world application.  
+
+* Initialize Zephyr environment for CLI use<br>
+Example :<br><br>
+<strong>```/c/Users/username/.crops/ceed/ceed -i 192.168.99.100 -d crops-zephyr-0.7.2-src  -g "git clone --branch v1.0.0 /zephyr-src /crops/zephyr-project/"```</strong>.
+
+* You can now build Zephyr applications from the CLI<br>
+Example:<br><br>
+<strong>```/c/Users/username/.crops/make.zephyr BOARD=arduino_101 -C /crops/zephyr-project/samples/nanokernel//apps/hello_world/"```</strong>
+
+* To build any of the other samples provided with the Zephyr source, please refer to the Zephyr source tree, which can be found at:<br><br>
+*C:\Users\user_name\crops-workspace\zephyr-source\*
 
 ## Troubleshooting ##
 * If you have issues starting up docker and it looks like this:
 <br<
-![inlineimg](images/sadDockerStart.JPG)
+[[/images/sadDockerStart.JPG|align=center]]
 <br>
 Then it means that the VirtualBox VM can't even start up. Goto the Oracle VM VirtualBox Manager and look at the logs. You reach the logs by right clicking on the default virtual machine and picking logs.
 <br>
-![inlineimg](images/VBOX_mgr.JPG)
+[[/images/VBOX_mgr.JPG|align=center]]
 <br>
-![inlineimg](images/VBOX_logs.JPG)
+[[/images/VBOX_logs.JPG|align=center]]
 * If the Vbox logs say something like:
 
 ``` Failed to open/create the internal network 'HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter #2' (VERR_INTNET_FLT_IF_NOT_FOUND).
 Failed to attach the network LUN (VERR_INTNET_FLT_IF_NOT_FOUND). ```
 
-It strongly implies that you did <strong>NOT</strong> install the NDIS5 Driver using the CROPS specific Docker Toolbox Installer: https://dl.dropboxusercontent.com/u/19449889/DockerToolbox-CROPS.exe
+It strongly implies that you did <strong>NOT</strong> install the NDIS5 Driver using the CROPS specific [Docker Toolbox for CROPS](https://dl.dropboxusercontent.com/u/19449889/DockerToolbox-CROPS.exe) installer
 * If there is no "default" machine in the Oracle VM VirtualBox Manager then it means that the Docker Quickstart Terminal's initial run failed to create one. Here are some handy tools to help understand what is happening:
  * To see what virtual machines are available:
 <br>
