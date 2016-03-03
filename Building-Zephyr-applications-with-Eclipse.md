@@ -5,10 +5,6 @@ A new plugin based on Eclipse Mars CDT [Managed Build System](http://help.eclips
 * [Configure CROPS Eclipse plugin on Mac OS X](how-to-use-plugin-on-mac)
 * [Configure CROPS Eclipse plugin on Windows](how-to-use-plugin-on-windows)
 
-## Prior work
-### eclipse-poky (mars-crops)
-To build the mars-crops "hacked" version of the eclipse-poky plugin, run [this script](eclipse-poky-mars-crops-sh)
-
 ## Issues/ToAddress
 * [Eclipse Zephyr Use Cases](eclipse-workspace-use-cases)
 * [Future Notes](Planning_and_Issues)
