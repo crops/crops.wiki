@@ -1,7 +1,7 @@
 ## eclipse-crops
 ### How to setup the "eclipse-crops" plugin on Mac
 
->**NOTE:** The following assumes you have already run the Zephyr installer:https://github.com/todorez/crops/blob/master/installers/zephyr-installer.sh. It also assumes you have installed **ceed**, the default location used by the plugin is ```/Users/<username>/.crops/ceed/ceed```
+>**NOTE:** The following assumes you have already run the Zephyr installer: **https://github.com/todorez/crops/blob/master/installers/zephyr-installer.sh**. It also assumes you have installed **ceed**, the default location used by the plugin is ```/Users/<username>/.crops/ceed/ceed```
 
 #### Install the Eclipse IDE
 1. Download Eclipse Installer (Mars 4.5.1)
@@ -23,7 +23,7 @@
 1. Launch the Eclipse IDE (from the Installer Launch button or from the Terminal or from Finder)
 2. Choose ```~/crops-workspace``` for your workspace location
 3. Help > Install New Software...
-4. Type ```crops-mac-1.65 - http://crops.jf.intel.com/eclipse-plugin/0.1.65.201602141611-mac/	
+4. Type ```crops-mac-1.65 - http://crops.minchev.co.uk/eclipse-plugin/0.1.65.201602141611-mac/	
 ``` in the box or use the Add... button.
 5. Select Crops Plug-in > Crops Plug-in Feature Group <version number>
 6. Accept the packages that will be installed
@@ -56,4 +56,3 @@
   * If the directory is empty, you might need to ```sudo rm -rf /crops``` and then ```sudo ln -s /Users/<username>/crops /crops```
 
 >**NOTE:** It seems that Docker will sometimes forget the symbolic link to the ```/crops``` folder when the docker daemon or the VM are restarted. It will then default to being a regular folder inside the VM rather than the symbolic link it needs to be.
-
