@@ -1,7 +1,7 @@
 ## eclipse-crops
 ### How to setup the "eclipse-crops" plugin on Windows
 
->**NOTE:** The following assumes you have already followed the [CROPS Windows Installation Instructions](http://crops.jf.intel.com:8888/todor/crops/wikis/EZ_Install_CROPS_Windows)
+>**NOTE:** The following assumes you have already installed Docker Toolbox and run the zephyr installer [steps 1 and 2](https://github.com/todorez/crops/wiki)
 
 #### Install the Eclipse IDE
 1. Download Eclipse Installer (Mars 4.5.1)
@@ -24,17 +24,17 @@
 1. Click on CROPS Plug-in Feature Group
 1. Click Uninstall.
 
-![inlineimg](images/EclipsePluginUninstall.JPG)
+[[/images/EclipsePluginUninstall.JPG]]
 
->NOTE: Uninstalling the plugin should only be required if you changed the URI (e.g., from timo-fedora.jf.intel.com to crops.jf.intel.com). Otherwise, Eclipse should be smart enough to update the plugin in place.
+>NOTE: Uninstalling the plugin should only be required if you changed the URI. Otherwise, Eclipse should be smart enough to update the plugin in place.
 
 #### Install the eclipse-crops plugin
 1. Launch the Eclipse IDE (from the Installer Launch button or from the MSYS2 terminal or from Windows Explorer or the Start menu)
 2. Choose ```/Users/<username>/crops-workspace``` for your workspace location
 3. Help > Install New Software...
-4. Type ```CROPS - http://crops.jf.intel.com/eclipse-plugin/latest``` in the box or use the Add... button.
-5. Select Crops Plug-in > Crops Plug-in Feature Group <version number>
-![inlineimg](images/EclipsePluginInstall.JPG)
+4. Type ```CROPS - http://crops.minchev.co.uk/eclipse-plugin/latest/``` in the box or use the Add... button.
+5. Select Crops Plug-in > Crops Plug-in Feature Group <version number><br>
+[[images/EclipsePluginInstall.JPG]]
 
 6. Accept the packages that will be installed
 7. Accept the license agreement
@@ -62,5 +62,4 @@
 4. Check that the crops containers are running by typing ```docker ps```
 4. Restart the **codi** container by typing ```docker restart <hash code for container>```
 5. Restart the ***toolchain container*** by typing ```docker restart <hash code for container>```
-6.  If the containers seem confused, you can always rerun the [zephyr-installer.sh](http://crops.jf.intel.com/zephyr-config/zephyr-installer.sh) from the Docker Quickstart Terminal.  If you answer N to the download new container questions (1 for CODI and 1 for the toolchain) the setup is VERY fast.
-
+6.  If the containers seem confused, you can always rerun the zephyr installer ([step 2](https://github.com/todorez/crops/wiki)) from the Docker Quickstart Terminal.  If you answer N to the download new container questions (1 for CODI and 1 for the toolchain) the setup is VERY fast.
