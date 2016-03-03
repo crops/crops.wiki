@@ -1,4 +1,4 @@
-##  1* . Install Docker  ##
+##  1 . Install Docker  ##
 * Windows users must use the [Docker Toolbox for CROPS](http://crops.minchev.co.uk/docker-toolbox/DockerToolbox-CROPS.exe) installer.  
 <strong>```**DO NOT USE THE STANDARD DOCKER TOOLBOX INSTALLER OR YOU WILL BE BITTEN BY THE NDIS5 BUG! **```</strong>.Bug details can be found [here](https://github.com/docker/toolbox/pull/439)
 <br><br>
@@ -9,7 +9,7 @@ These are the choices you need to have selected when you do the DockerToolbox In
 
 * Mac users can download the standard [Docker Toolbox](https://www.docker.com/products/docker-toolbox) installer package for Mac OS X.
  
-## 2* . Run Zephyr Installer ##
+## 2 . Run Zephyr Installer ##
 Now you need to run the Zephyr installer from the Docker Quickstart Terminal. From within the Docker Quickstart Terminal do:
 <br><br>
 ``` $>source <(curl -s https://raw.githubusercontent.com/todorez/crops/master/installers/zephyr-installer.sh)```
@@ -21,7 +21,7 @@ If you already have the correct images, you can answer "No" to the download ques
 [[/images/DockerContainersRunning.JPG|align=center]]
 <br><br>
 
-## 3* . Build Zephyr applications using the CLI or Eclipse ##
+## 3 . Build Zephyr applications using the CLI or Eclipse ##
 
 * [Build Zephyr applications with Eclipse](Building-Zephyr-applications-with-Eclipse)
 * [Build Zephyr applications with the CLI](Build-Zephyr-applications-using-the-CLI)
