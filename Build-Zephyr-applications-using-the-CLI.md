@@ -12,7 +12,7 @@ Example:<br><br>
 * To build any of the other samples provided with the Zephyr source, please refer to the Zephyr source tree, which can be found at:<br><br>
 *C:\Users\user_name\crops-workspace\zephyr-source\*
 
-##  Create and build a ne Zephyr application  ##
+##  Create and build a new Zephyr application  ##
 
 * Create a new Zephyr application in **C:\Users\user_name\crops-workspace\** by following the instructions in [Zephyr Application Development Primer](https://www.zephyrproject.org/doc/application/apps_structure.html#create-directory-structure)<br><br>
 Example:<br>
