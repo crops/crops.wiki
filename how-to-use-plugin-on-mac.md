@@ -31,8 +31,6 @@
 8. Click ok when asked about unsigned content.
 9. Restart Eclipse if asked to do so.
 
->**NOTE:** You will need to be on the Intel network to connect to the eclipse-crops update site
-
 ###3* Create your first project with the eclipse-crops plugin
 1. If this is your first time running the Eclipse IDE, click on Workbench when the welcome screen appears.
 2. You should be in the C/C++ perspective by default, if not choose it from the Perspectives menu (icon).
