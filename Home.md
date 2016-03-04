@@ -12,7 +12,7 @@ These are the choices you need to have selected when you do the DockerToolbox In
 ## 2 . Run Zephyr Installer ##
 Now you need to run the Zephyr installer from the Docker Quickstart Terminal. From within the Docker Quickstart Terminal do:
 <br><br>
-```$>curl -O -s https://raw.githubusercontent.com/todorez/crops/master/installers/zephyr-installer.sh && source ./zephyr-installer.sh```
+```$>curl -kOs https://raw.githubusercontent.com/todorez/crops/master/installers/zephyr-installer.sh && source ./zephyr-installer.sh```
 <br><br>
 If you already have the correct images, you can answer "No" to the download questions. **If you are unsure, answer "Yes" to all questions.** This will set up your docker in a known CROPS compliant configuration. The containers should look like, though the ids will be different:
 <br><br>
