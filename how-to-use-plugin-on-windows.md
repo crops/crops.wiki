@@ -1,4 +1,3 @@
-## eclipse-crops
 ### How to setup the "eclipse-crops" plugin on Windows
 
 >**NOTE:** The following assumes you have already installed Docker Toolbox and run the zephyr installer [steps 1 and 2](https://github.com/todorez/crops/wiki)
