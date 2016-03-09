@@ -3,7 +3,7 @@ After the installer completes, it will provide suggestions about initializing yo
 
 * Initialize Zephyr environment for CLI use<br>
 Example :<br><br>
-<strong>```/c/Users/username/.crops/ceed/ceed -i 192.168.99.100 -d crops-zephyr-0.7.2-src  -g "git clone --branch v1.0.0 /zephyr-src /crops/zephyr-project/"```</strong>.
+<strong>```/c/Users/username/.crops/ceed/ceed -i 192.168.99.100 -d crops-zephyr-0-7-2-src  -g "git clone --branch v1.0.0 /zephyr-src /crops/zephyr-project/"```</strong>.
 
 * You can now build Zephyr applications from the CLI<br>
 Example:<br><br>
