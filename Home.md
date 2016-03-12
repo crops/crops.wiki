@@ -1,8 +1,7 @@
 ##  1 . Install Docker  ##
-* Windows users must use the [Docker Toolbox for CROPS](http://crops.minchev.co.uk/docker-toolbox/DockerToolbox-CROPS.exe) installer.  
-<strong>```**DO NOT USE THE STANDARD DOCKER TOOLBOX INSTALLER OR YOU WILL BE BITTEN BY THE NDIS5 BUG! **```</strong>.Bug details can be found [here](https://github.com/docker/toolbox/pull/439)
+* Windows users can download the standard [Docker Toolbox](https://www.docker.com/products/docker-toolbox) installer package for Windows.
 <br><br>
-These are the choices you need to have selected when you do the DockerToolbox Installation.  If you do not have an NDIS5 checkbox, it means that you are running the <strong>wrong</strong> installer!.
+These are the choices you need to have selected when you do the DockerToolbox installation on Windows.  
 <br>
 
 [[/images/DockerToolboxCropsChoices.JPG|align=center]]
