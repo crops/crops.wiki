@@ -25,11 +25,9 @@ If you already have the correct images, you can answer "No" to the download ques
 * [Build Zephyr applications with Eclipse](Building-Zephyr-applications-with-Eclipse)
 * [Build Zephyr applications with the CLI](Build-Zephyr-applications-using-the-CLI)
 
-## 4 . Debug Zephyr applications using the CLI or Eclipse ##
+## 4 . Flash/Debug Zephyr applications using the CLI or Eclipse ##
 
-* [Build Zephyr applications with Eclipse](Building-Zephyr-applications-with-Eclipse)
-* [Build Zephyr applications with the CLI](Build-Zephyr-applications-using-the-CLI)
-
+* [Flash/Debug Zephyr applications with the CLI](Debug-Flash-Zephyr-applications-using-the-CLI)
 
 ## Troubleshooting ##
 
