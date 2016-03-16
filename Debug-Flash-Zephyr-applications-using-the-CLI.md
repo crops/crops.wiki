@@ -1,0 +1,1 @@
+Debug/Flash Zephyr applications using the CLI
