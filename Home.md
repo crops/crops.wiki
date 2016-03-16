@@ -27,7 +27,7 @@ If you already have the correct images, you can answer "No" to the download ques
 
 ## 4 . Flash/Debug Zephyr applications using the CLI or Eclipse ##
 
-* [Flash/Debug Zephyr applications with the CLI](Debug-Flash-Zephyr-applications-using-the-CLI)
+* [Flash/Debug Zephyr applications with the CLI](Debug-or-Flash-Zephyr-applications-using-the-CLI)
 
 ## Troubleshooting ##
 
