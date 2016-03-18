@@ -18,7 +18,12 @@
 ####  5 . Download [Zadig](http://zadig.akeo.ie/) and launch it ####
 
 ####  6 . Install libusbk drivers to one of the Flyswatter interfaces ####
- 
+
+The box on the left shows the currently installed driver and the one on the right provides a drop-down menu with alternative drivers. Please select "libusbK" from the drop-down menu and click "Replace Driver".
+  
+[[/images/ftdibus.jpg|align=center]]
+
+This is how the Flyswatter interfaces will look after the driver is installed.
 [[/images/zadig1.JPG|align=center]]
 <br><br>
 OR
