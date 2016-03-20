@@ -6,6 +6,7 @@
 ###1* Install the Eclipse IDE
 1. Download Eclipse Installer (Mars 4.5.1)
   * https://www.eclipse.org/downloads
+[[/images/MacEclipseInstaller.png|align=center]]
 2. Launch Eclipse Installer
   * _Perform any needed updates in Eclipse Installer_ (and restart the installer)
 3. Choose **Eclipse IDE for C/C++ Developers**
@@ -18,6 +19,9 @@
 >**NOTE:** If you want to test multiple versions of eclipse and plugin configurations, turn off "BUNDLE POOLS..." from the Eclipse Installer menu. Each installation will be contained in its own directory.
 
 >If you want more control over the installation experience, choose "ADVANCED..." from the Eclipse Installer menu
+
+>**NOTE:** The plugin requires that JDK 8 or later is installed. It can be downloaded from here:
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ###2* Install the eclipse-crops plugin
 1. Launch the Eclipse IDE (from the Installer Launch button or from the Terminal or from Finder)
