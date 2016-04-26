@@ -2,13 +2,13 @@
 
 * Create a build directory under your $HOME directory  <br>
 Example :<br><br>
-<strong>```mkdir $HOME/ostro-workdir;cd $HOME/ostro-workdir```</strong>
+<strong>```mkdir $HOME/ostro-workdir;cd $HOME/ostro-workdir``` </strong>
 
 * Run bitbake.ostro with your required target <br>
 Example :<br><br>
 <strong>```bitbake.ostro ostro-image-noswupd```</strong>
 
-* After the build completes the image can be found in $HOME/ostro-workdir/images <br>
+* After the build completes the image can be found in $HOME/ostro-workdir/images<br>
 
 ##  Build a custom Ostro OS image  ##
 
