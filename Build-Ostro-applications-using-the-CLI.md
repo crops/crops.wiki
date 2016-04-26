@@ -26,7 +26,7 @@ Example :<br><br>
 
 * Add required package to $HOME/ostro-workdir/ostro-shared/conf/ostro.conf <br>
 Example :<br><br>
-<strong>```IMAGE_INSTALL += "my_package_name"```</strong>
+<strong>```IMAGE_INSTALL_append += "my_package_name"```</strong>
 
 * Run bitbake.ostro with your required target <br>
 Example :<br><br>
