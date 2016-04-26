@@ -5,8 +5,6 @@ After the installer completes, it will provide suggestions about initializing yo
 Example :<br><br>
 <strong>```mkdir $HOME/ostro-workdir;cd $HOME/ostro-workdir```</strong>.
 
-make a workdir- 
-
 * Run bitbake.ostro with your required target <br>
 Example :<br><br>
 <strong>```bitbake.ostro ostro-image-noswupd```</strong>.
