@@ -17,7 +17,7 @@ If you already have the correct images, you can answer "No" to the download ques
 
 ## 3 . Build Ostro applications using the CLI##
 
-* [Build Zephyr applications with the CLI](Build-Ostro-applications-using-the-CLI)
+* [Build Ostro applications with the CLI](Build-Ostro-applications-using-the-CLI)
 
 ## Troubleshooting ##
 
