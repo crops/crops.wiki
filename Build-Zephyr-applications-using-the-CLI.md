@@ -1,27 +1,33 @@
-##  Initialize Zephyr source and build sample "hello world" application  ##
-After the installer completes, it will provide suggestions about initializing you environment for Zephyr builds and building a sample hello_world application.  
+##  Initialize Zephyr Environment ##
+You must initialize the Zephyr environment at the start of each session.
+* Run Docker QuickStart Terminal 
+* Run zephyr installer to set environment variables. No need to download CODI and CEED if you have already run installer
+~~~~
+source zephyr_installer.sh. 
+~~~~
+* If you have not done so already, check out Zephyr source code
+~~~
+$CEED_EXE -d $ZEPHYR_CONTAINER  -g "git clone --branch v1.0.0 /zephyr-src /crops/zephyr-project/"
+~~~
+* Source code is checked out to /crops in container and will appear in $HOMEPATH/crops-workspace on the Windows host. This bind mount is set by zephyr-installer.sh and is currently hardcoded.
+* You can now build Zephyr applications from the CLI
 
-* Initialize Zephyr environment for CLI use<br>
-Example :<br><br>
-<strong>```/c/Users/username/.crops/ceed/ceed -i 192.168.99.100 -d crops-zephyr-0-7-2-src  -g "git clone --branch v1.0.0 /zephyr-src /crops/zephyr-project/"```</strong>.
-
-* You can now build Zephyr applications from the CLI<br>
-Example:<br><br>
-<strong>```/c/Users/username/.crops/make.zephyr BOARD=arduino_101 -C /crops/zephyr-project/samples/nanokernel/apps/hello_world/"```</strong>
-
-* To build any of the other samples provided with the Zephyr source, please refer to the Zephyr source tree, which can be found at:<br><br>
-*C:\Users\user_name\crops-workspace\zephyr-source\*
+##  Build sample "hello world" application  ##
+* Build sample as follows
+~~~~
+$HOMEPATH/.crops/make.zephyr BOARD=arduino_101 -C /crops/zephyr-project/samples/nanokernel/apps/hello_world
+~~~~
+* Binary can be found in $HOMEPATH/crops-workspace/zephyr-project/samples/nanokernel/apps/hello_world/outdir/zephyr.bin
+* Other samples provided with the Zephyr source can be built in a similar way
 
 ##  Create and build a new Zephyr application  ##
+* Create a new Zephyr application in **$HOMEPATH/crops-workspace** by following the instructions in [Zephyr Application Development Primer](https://www.zephyrproject.org/doc/application/apps_structure.html#create-directory-structure)
+* Build the application
+~~~~
+$HOMEPATH/.crops/make.zephyr BOARD=arduino_101 -C /crops/my_app
+~~~~
+* Clean the application
+~~~~
+$HOMEPATH/.crops/make.zephyr pristine BOARD=arduino_101 -C /crops/my_app
+~~~~
 
-* Create a new Zephyr application in **C:\Users\user_name\crops-workspace\** by following the instructions in [Zephyr Application Development Primer](https://www.zephyrproject.org/doc/application/apps_structure.html#create-directory-structure)<br><br>
-Example:<br>
-<strong>```C:\Users\user_name\crops-workspace\my_app```</strong>
-
-* Build the application<br><br>
-Example:<br>
-<strong>```/c/Users/username/.crops/make.zephyr BOARD=arduino_101 -C /crops/my_app"```</strong>
-
-* Clean the application<br><br>
-Example:<br>
-<strong>```/c/Users/username/.crops/make.zephyr pristine BOARD=arduino_101 -C /crops/my_app"```</strong>
