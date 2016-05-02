@@ -11,9 +11,9 @@
 * If you are behind a corporate firewall you must configure environment to use proxy server. We recommend using a proxy routing tool such as [Proxifier](https://www.proxifier.com) as manual configuration is difficult
     * Using Proxifier
         * In Profile -> Proxy Server add your https proxy server
-        * In Profile -> Proxification Rules add the following rule
+        * In Profile -> Proxification Rules add the following rules
             * Name = "Docker Local", Target Hosts = 192.168.*, Action = Direct
-            * Name = "Docker remote", Aplications = "docker.exe; VBoxHeadless.exe", Action = Proxy HTTPS
+            * Name = "Docker Remote", Applications = "docker.exe; VBoxHeadless.exe", Action = ProxyHTTPS
     * Manual configuration
         * Follow instructions at http://toedter.com/2015/05/11/docker-on-windows-behind-a-firewall and adapt for MinGW shell (non trivial)
         * In MinGW shell set https_proxy and make sure no_proxy contains 192.168.99.100
