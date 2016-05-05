@@ -10,7 +10,7 @@
 3. Choose **Eclipse IDE for C/C++ Developers**
   * Install in a convenient location for you, e.g. ```C:\Users\<username>\eclipse\mars\```
 
-|  To launch Eclipse from an MSYS2 Terminal window:  |
+|  To launch Eclipse from a Docker Quickstart Terminal window:  |
 |:---------------------------------------------------------|
 | ```/c/Users/<username>/eclipse/mars/eclipse/eclipse.exe &``` |
 
@@ -28,7 +28,7 @@
 >NOTE: Uninstalling the plugin should only be required if you changed the URI. Otherwise, Eclipse should be smart enough to update the plugin in place.
 
 #### Install the eclipse-crops plugin
-1. Launch the Eclipse IDE (from the Installer Launch button or from the MSYS2 terminal or from Windows Explorer or the Start menu)
+1. Launch the Eclipse IDE from the Docker Quickstart Terminal.  Starting Eclipse in any other way will result in not knowing necessary information about the docker env variables. 
 2. Choose ```/Users/<username>/crops-workspace``` for your workspace location
 3. Help > Install New Software...
 4. Type ```CROPS - http://crops.minchev.co.uk/eclipse-plugin/latest/``` in the box or use the Add... button.
