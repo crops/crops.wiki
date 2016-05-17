@@ -1,4 +1,4 @@
-# Docker
+## Docker Installation
 * If you have issues starting up docker and it looks like this:
 <br<
 [[/images/sadDockerStart.JPG|align=center]]
@@ -58,14 +58,14 @@ and then you probably also need to do:
 <br>
 and then you will need to redo the ``` docker-machine env default ``` referenced above. This is a good way to see what the errors are if the virtual machine creation is causing you problems.  Also, there are alot of advanced options for the vm creation.
  
-# Building
-* If you the error "make: warning:  Clock skew detected.  Your build may be incomplete." then the clock on your docker machine is out of sync with your host. Fix as follows
+## Building
+
+* If you see the error "make: warning:  Clock skew detected.  Your build may be incomplete." then the clock on your docker machine is out of sync with your host. Fix as follows
 ~~~~
 docker-machine ssh default "sudo date -u $(date -u +%m%d%H%M%Y)"
 ~~~~
-You may see the same problem in your next session, so just run the same command again. For more details see this [article](http://stackoverflow.com/questions/24551592/how-to-make-sure-dockers-time-syncs-with-that-of-the-host)
 
-# Network Connectivity
+## Network Connectivity
 
 * If you experience network connectivity issues please execute the following commands from the Docker terminal and provide the output along with a description of your issue
 
