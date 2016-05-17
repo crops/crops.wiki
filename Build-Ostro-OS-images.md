@@ -18,9 +18,3 @@ If you already have the correct images, you can answer "No" to the download ques
 ## 3 . Build Ostro applications using the CLI##
 
 * [Build Ostro applications with the CLI](Build-Ostro-applications-using-the-CLI)
-
-## Troubleshooting ##
-
-If you experience any issues, please refer to the troubleshooting page below. If you the problem is not covered in the documentation and you still cannot resolve it, please open an [issue on github](https://github.com/crops/crops/issues).
-
-* [CROPS troubleshooting](CROPS-troubleshooting)
