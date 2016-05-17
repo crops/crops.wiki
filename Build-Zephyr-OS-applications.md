@@ -41,9 +41,3 @@ If you already have the correct images, you can answer "No" to the download ques
 ## 4 . Flash/Debug Zephyr applications using the CLI or Eclipse ##
 
 * [Flash/Debug Zephyr applications with the CLI](Debug-or-Flash-Zephyr-applications-using-the-CLI)
-
-## Troubleshooting ##
-
-If you experience any issues, please refer to the troubleshooting page below. If you the problem is not covered in the documentation and you still cannot resolve it, please open an [issue on github](https://github.com/todorez/crops/issues).
-
-* [CROPS troubleshooting](CROPS-troubleshooting)
