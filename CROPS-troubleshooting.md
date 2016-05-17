@@ -13,7 +13,11 @@ Then it means that the VirtualBox VM can't even start up. Goto the Oracle VM Vir
 ``` Failed to open/create the internal network 'HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter #2' (VERR_INTNET_FLT_IF_NOT_FOUND).
 Failed to attach the network LUN (VERR_INTNET_FLT_IF_NOT_FOUND). ```
 
-It strongly implies that you did <strong>NOT</strong> install the NDIS5 Driver using the CROPS specific [Docker Toolbox for CROPS](https://dl.dropboxusercontent.com/u/19449889/DockerToolbox-CROPS.exe) installer
+It strongly implies that you did <strong>NOT</strong> install the NDIS5 Driver
+
+[[/images/DockerToolboxCropsChoices.JPG|align=center]]
+
+
 * If there is no "default" machine in the Oracle VM VirtualBox Manager then it means that the Docker Quickstart Terminal's initial run failed to create one. Here are some handy tools to help understand what is happening:
  * To see what virtual machines are available:
 <br>
