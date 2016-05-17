@@ -69,7 +69,7 @@ docker-machine ssh default "sudo date -u $(date -u +%m%d%H%M%Y)"
 
 * If you experience network connectivity issues please execute the following commands from the Docker terminal and provide the output along with a description of your issue
 
-1. Current host network settings
+1. Host network settings
 
    ``` ipconfig ```
 
@@ -85,11 +85,11 @@ docker-machine ssh default "sudo date -u $(date -u +%m%d%H%M%Y)"
 
    ``` docker version ```
 
- 3.2 Current VM network settings
+ 3.2 VM network settings
 
    ``` ifconfig ```
 
- 3.3 Current VM DNS server
+ 3.3 VM DNS server
 
    ``` cat /etc/resolv.conf ```
 
