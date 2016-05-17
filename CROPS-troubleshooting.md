@@ -65,5 +65,30 @@ docker-machine ssh default "sudo date -u $(date -u +%m%d%H%M%Y)"
 ~~~~
 You may see the same problem in your next session, so just run the same command again. For more details see this [article](http://stackoverflow.com/questions/24551592/how-to-make-sure-dockers-time-syncs-with-that-of-the-host)
 
+# Network Connectivity
 
-                 
+* If you experience network connectivity issues please execute the following commands from the Docker terminal and provide the output along with a description of your issue
+
+1. Current host network settings
+
+   ``` ipconfig ```
+
+2. Enter the docker VM
+
+   ```  docker-machine ssh default  ```
+
+ 2.1 Docker version
+
+   ``` docker version ```
+
+ 2.2 Current VM network settings
+
+   ``` ifconfig ```
+
+ 2.3 Current VM DNS server
+
+   ``` cat /etc/resolv.conf ```
+
+ 2.4 Current iptables rules
+
+   ``` sudo iptables-save ```
