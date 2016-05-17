@@ -73,22 +73,32 @@ docker-machine ssh default "sudo date -u $(date -u +%m%d%H%M%Y)"
 
    ``` ipconfig ```
 
-2. Enter the docker VM
+2. Current Environment Settings
+
+   ```  env  ```
+
+3. Enter the docker VM
 
    ```  docker-machine ssh default  ```
 
- 2.1 Docker version
+ 3.1 Docker version
 
    ``` docker version ```
 
- 2.2 Current VM network settings
+ 3.2 Current VM network settings
 
    ``` ifconfig ```
 
- 2.3 Current VM DNS server
+ 3.3 Current VM DNS server
 
    ``` cat /etc/resolv.conf ```
 
- 2.4 Current iptables rules
+ 3.3 Current VM DNS server
+
+   ``` cat /etc/resolv.conf ```
+
+   ``` nslookup www.google.com ```
+
+ 3.4 Current iptables rules
 
    ``` sudo iptables-save ```
