@@ -93,10 +93,6 @@ docker-machine ssh default "sudo date -u $(date -u +%m%d%H%M%Y)"
 
    ``` cat /etc/resolv.conf ```
 
- 3.3 Current VM DNS server
-
-   ``` cat /etc/resolv.conf ```
-
    ``` nslookup www.google.com ```
 
  3.4 Current iptables rules
